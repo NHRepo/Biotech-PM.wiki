@@ -1,8 +1,3 @@
-Here’s the updated **Clinical Trials Data** section with details about the regulatory documents needed to start up a clinical trial, as well as maintenance documents:
-
-```markdown
-# Clinical Trials Data
-
 ## Types of Clinical Data
 Clinical trials generate various types of data that are essential for evaluating the safety and efficacy of new treatments. Key categories include:
 
