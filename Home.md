@@ -20,25 +20,3 @@ As a biotechnologist and product manager in health technology, I aim to compile 
 Additionally, this wiki features resources on Product Management, Market Trends, Data Privacy and Security, and Professional Development, creating a holistic view of the knowledge and skills necessary for success in these fields.
 
 By bringing together these diverse topics, this wiki aims to foster a deeper understanding of how biotechnology and health technology interconnect, driving innovation and improving health outcomes. Whether you are looking to expand your knowledge, share insights, or explore new trends, you will find valuable information here.
-
-## Index
-
-- [Biotechnology](#biotechnology)
-- [Food Biotechnology](#food-biotechnology)
-- [Health Tech](#health-tech)
-- [Insurance and Claims Management](#insurance-and-claims-management)
-- [Clinical Trials](#clinical-trials)
-- [Architecture](#architecture)
-- [AI in Health Tech](#ai-in-health-tech)
-- [FHIR](#fhir)
-- [HiTrust](#hitrust)
-- [Data Privacy and Security](#data-privacy-and-security)
-- [Intellectual Property (IP)](#intellectual-property-ip)
-- [Good Manufacturing Practices (GMP)](#good-manufacturing-practices-gmp)
-- [Regenerative Agriculture](#regenerative-agriculture)
-- [Product Management in Biotechnology](#product-management-in-biotechnology)
-- [Market Trends in Health Tech](#market-trends-in-health-tech)
-- [Case Studies](#case-studies)
-- [Collaboration and Communication](#collaboration-and-communication)
-- [Professional Development](#professional-development)
-- [Future Directions](#future-directions)
