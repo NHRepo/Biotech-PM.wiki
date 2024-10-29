@@ -28,8 +28,15 @@ The claims process is the procedure through which healthcare providers seek reim
 ## Types of Insurance
 1. **Public Insurance**
    - **Medicare**: A federal program providing health coverage to individuals aged 65 and older, and some younger people with disabilities.
+     - **Medicare Part A**: Hospital insurance covering inpatient hospital stays, skilled nursing facility care, hospice, and some home health care.
+     - **Medicare Part B**: Medical insurance covering outpatient care, preventive services, and some home health care.
+     - **Medicare Part C (Medicare Advantage)**: A bundled plan that includes Part A, Part B, and often Part D, offered by private insurers.
+     - **Medicare Part D**: Prescription drug coverage available to anyone with Medicare.
+
    - **Medicaid**: A state and federal program offering coverage to low-income individuals and families.
-   - **Children’s Health Insurance Program (CHIP)**: Provides health coverage to uninsured children in families with incomes too high to qualify for Medicaid.
+     - **Traditional Medicaid**: Covers a range of services including inpatient and outpatient hospital services, physician services, laboratory and x-ray services, and home health care.
+     - **Medicaid Managed Care**: States contract with private insurers to provide Medicaid services, often with a focus on preventive care and management of chronic conditions.
+     - **Children's Health Insurance Program (CHIP)**: Provides coverage for uninsured children in families with incomes too high to qualify for Medicaid.
 
 2. **Private Insurance**
    - **Employer-Sponsored Insurance**: Health plans provided by employers to their employees, often as part of employee benefits.
@@ -42,6 +49,28 @@ The claims process is the procedure through which healthcare providers seek reim
 3. **Price Transparency**: Regulatory requirements for insurers to provide clear cost information, helping patients make informed decisions about their healthcare.
 4. **Automation and Technology**: The use of AI and machine learning in claims processing to streamline workflows, reduce errors, and improve efficiency.
 5. **Data Analytics**: Increasing reliance on data analytics to assess claims trends, identify fraud, and enhance decision-making processes in claims management.
+
+## Formularies
+A formulary is a list of medications approved for use by a health insurance plan. Formularies play a crucial role in determining which drugs are covered and at what cost. The process of deciding on a formulary typically involves the following steps:
+
+1. **Pharmacy and Therapeutics (P&T) Committee**: This committee, composed of healthcare professionals including physicians, pharmacists, and specialists, evaluates medications based on clinical efficacy, safety, and cost-effectiveness.
+
+2. **Clinical Evidence Review**: The P&T committee reviews clinical studies, treatment guidelines, and recommendations from professional organizations to assess the therapeutic value of medications.
+
+3. **Cost-Effectiveness Analysis**: Evaluating the cost of drugs in relation to their benefits and outcomes. This includes considering factors like overall treatment costs, patient adherence, and potential for adverse effects.
+
+4. **Negotiations with Manufacturers**: Insurers may negotiate pricing and rebate agreements with pharmaceutical manufacturers to influence which medications are included in the formulary.
+
+5. **Regulatory Requirements**: Formularies must comply with federal and state regulations, which may dictate coverage rules and patient access provisions.
+
+6. **Patient Needs**: The formulary may also consider patient demographics and needs, ensuring that essential medications for common health conditions are included.
+
+## Trends in Formularies
+1. **Emphasis on Specialty Drugs**: Increasing inclusion of high-cost specialty medications in formularies, often requiring additional prior authorization.
+
+2. **Value-Based Contracts**: Some insurers are entering into contracts with drug manufacturers that tie reimbursement levels to the drug’s effectiveness and outcomes.
+
+3. **Formulary Management Tools**: Advanced analytics and software are increasingly being used to manage formulary lists dynamically based on evolving clinical data and market conditions.
 
 ## Regulatory Bodies
 1. **Centers for Medicare & Medicaid Services (CMS)**
