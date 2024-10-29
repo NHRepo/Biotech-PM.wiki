@@ -21,5 +21,12 @@ A study by Mendel and UMass Amherst evaluated hallucinations in AI-generated med
 - **Findings**: GPT-4o had 21 incorrect and 50 generalized summaries; Llama-3 had 19 incorrect and 47 generalized.
 - **Implications**: AI inaccuracies can undermine medical record reliability; the global AI healthcare market could reach $18.8 billion by 2027.
 
+## Risks of Biometric Spoofing in Healthcare
+Biometric spoofing presents significant risks in the medical domain, including:
+- **Falsified ECG Signals**: Manipulating electrocardiogram data can lead to incorrect diagnoses or treatments.
+- **Falsified Radiology Imaging**: Altering images can mislead clinicians, impacting patient care decisions.
+- **Voice and Facial Recognition**: Impersonating patients or healthcare professionals can compromise security and data integrity.
+- **Biometric Authentication**: Risks in using biometric data for access control can lead to unauthorized access to sensitive patient information.
+
 ## Case Studies
 Examples of successful AI applications in healthcare highlight the transformative potential of these technologies, showcasing improved patient outcomes and operational efficiencies.
