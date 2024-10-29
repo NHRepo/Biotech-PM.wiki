@@ -1,4 +1,4 @@
-### Overview of JCAHO
+### Overview of JCAHO (Joint Commission on Accreditation of Healthcare Organizations)
 
 **1. Purpose and Mission**
    - The Joint Commission aims to improve the quality and safety of healthcare for the public. It does this by establishing rigorous standards and conducting evaluations of healthcare organizations to ensure they meet these standards.
