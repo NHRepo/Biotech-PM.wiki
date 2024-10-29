@@ -1,5 +1,6 @@
 Evinova drug development suite: A suite of digital solutions co-created with patients, including:
 Evinova unified trial solution: A GxP-validated solution for patients, site staff, and sponsors to improve trial delivery, including traditional, hybrid, and decentralized trials. It enhances patient experience and supports data collection, virtual visits, remote monitoring, and sample tracking.
+
 Evinova study design and planning: This module utilizes AI and machine learning to help design optimal studies, estimate costs, assess operational feasibility, and forecast trends. It also considers the study's carbon footprint and impact on patient experience.
 
 
