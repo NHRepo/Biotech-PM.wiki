@@ -1,5 +1,3 @@
-# Clinical Trials Data
-
 ## Types of Clinical Data
 Clinical trials generate various types of data that are essential for evaluating the safety and efficacy of new treatments. Key categories include:
 
