@@ -107,9 +107,17 @@ Modern data pipelines facilitate the seamless flow of data from collection to an
 ## GxP and Regulatory Requirements
 Good Practice (GxP) regulations ensure that clinical trials meet quality standards:
 
-- **Good Clinical Practice (GCP)**: Guidelines that govern the design, conduct, performance, and monitoring of clinical trials.
-- **Good Laboratory Practice (GLP)**: Regulations applicable to laboratory studies that support clinical trial data.
-- **Good Manufacturing Practice (GMP)**: Standards that ensure the quality of drugs and biological products.
+| **Guideline**                        | **Description**                                                                                                                                                              |
+|--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Good Clinical Practice (GCP)**     | A quality assurance system for clinical trials that is legally required in many countries. Regulatory authorities will not license new products that do not follow GCP rules. Guidelines govern the design, conduct, performance, and monitoring of clinical trials. |
+| **Good Laboratory Practice (GLP)**   | A set of guidelines and policies that ensure the quality of non-clinical laboratory practices. GLP also ensures that data from studies is credible, recoverable, and corresponds to the testing phase outcomes. These regulations are applicable to laboratory studies that support clinical trial data. |
+| **Good Manufacturing Practice (GMP)**| Ensures that products and packages are labeled correctly, uncontaminated, and meet intended claims. GMP standards ensure the quality of drugs and biological products. |
+| **Good Distribution Practice (GDP)** | Regulates the storage, transportation, and distribution of pharmaceutical products. GDP ensures that products are handled, stored, and transported under suitable conditions. |
+| **Good Pharmacovigilance Practice (GVP)** | Guidelines for pharmaceutical companies to help prevent harm to humans caused by adverse drug reactions (ADRs).                                                     |
+| **Good Storage Practice (GSP)**     | Refers to the proper storage and handling of pharmaceutical products.                                                                                                      |
+| **Good Documentation Practice**      | An essential part of the quality assurance system that ensures that all development, manufacturing, and testing activities can be traced.                                   |
+| **Data Management**                  | GxP helps ensure continuous improvement and proper risk management in the drug manufacturing process.                                                                       |
+
 
 Compliance with these regulations is critical for gaining regulatory approval and ensuring patient safety.
 
