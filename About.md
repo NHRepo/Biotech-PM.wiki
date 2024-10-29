@@ -1,4 +1,4 @@
-### ### **Welcome to the Biotech-PM wiki!**
+**Welcome to the Biotech-PM wiki!**
 
 Welcome to the Biotechnology and Health Technology Wiki
 
