@@ -76,5 +76,3 @@ The operations side of clinical trials encompasses various logistical and manage
 
 By understanding these operational components, stakeholders involved in clinical trials can contribute to the efficient conduct of research and the successful development of new therapies. Effective operations ensure that trials are not only compliant but also optimized for quality and participant safety.
 ```
-
-Feel free to copy and paste this Markdown text into your GitHub wiki page for the Clinical Trials section. Let me know if you need any more modifications or additional information!
