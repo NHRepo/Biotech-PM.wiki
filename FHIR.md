@@ -1,6 +1,4 @@
-# FHIR (Fast Healthcare Interoperability Resources)
-
-## Introduction to FHIR
+## Introduction to FHIR (Fast Healthcare Interoperability Resources)
 FHIR is a standard for exchanging healthcare information electronically. Developed by HL7, it aims to simplify interoperability between different health information systems, facilitating data sharing and integration across various platforms.
 
 ## Importance for Interoperability
