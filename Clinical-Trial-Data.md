@@ -139,6 +139,36 @@ Compliance with these regulations is critical for gaining regulatory approval an
 | **Change Management**             | - Use **version control systems** (e.g., Git) for tracking changes and facilitating rollbacks.<br>- Document all system changes in an accessible change log.                                                                                                                                | - Establish a formal change management process to assess impacts and notify users of updates in a timely manner.                                                                                                                    |
 | **Stakeholder Collaboration**     | - Conduct **requirements-gathering sessions** with end users to address specific needs.<br>- Involve users in the **testing phase** (user acceptance testing) to ensure the system meets their needs.                                                                                         | - Facilitate regular cross-functional meetings to discuss project status and align on data management goals.                                                                                                                         |
 
+## Common KPIs for Clinical Trials 
+
+| **KPI**                     | **Definition**                                                       | **Importance**                                                                                       |
+|-----------------------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| Patient Enrollment Rate     | Percentage of eligible patients who enroll in the trial.           | Indicates the trial's appeal and the effectiveness of recruitment strategies.                       |
+| Retention Rate              | Percentage of enrolled patients who complete the trial.             | High retention indicates patient satisfaction and successful management of trial logistics.         |
+| Data Quality Score          | Measure of accuracy and completeness of collected data.             | Ensures reliability of trial results and compliance with regulatory standards.                      |
+| Adverse Event Reporting Rate| Frequency of reported adverse events during the trial.              | Critical for safety monitoring and regulatory compliance.                                           |
+| Protocol Compliance Rate    | Percentage of sites adhering to the trial protocol.                 | High compliance indicates effective site training and management, ensuring data integrity.          |
+| Query Resolution Time       | Average time taken to resolve data queries or discrepancies.        | Short resolution times suggest efficient data management processes.                                 |
+| Site Activation Time        | Time taken to activate trial sites from selection to enrollment.    | Shorter times indicate effective site management and readiness for patient enrollment.              |
+| Monitoring Visit Compliance  | Percentage of scheduled monitoring visits completed on time.       | Ensures adherence to monitoring plans and supports data integrity.                                  |
+| Overall Study Timeline      | Duration from trial initiation to completion of data collection.    | Helps assess efficiency and predict future trial timelines.                                        |
+| Cost per Patient            | Total trial costs divided by the number of enrolled patients.       | Important for budget management and evaluating the financial viability of the trial.               |
+| Statistical Significance    | Measure of whether trial results are statistically significant.     | Essential for determining the validity of the trial findings and supporting regulatory submissions. |
+
+##Common KPIs for Patient Facing Applications 
+| **KPI**                     | **Definition**                                                       | **Importance**                                                                                       |
+|-----------------------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| User Engagement Rate        | Percentage of active users interacting with the app.               | Indicates value and encourages adherence to treatment plans.                                        |
+| Patient Satisfaction Score   | Measure of patient satisfaction collected through surveys.          | Identifies areas for improvement to enhance user experience.                                       |
+| Net Promoter Score (NPS)   | Gauges patient loyalty and likelihood to recommend the app.        | High scores suggest patient satisfaction and potential for word-of-mouth growth.                   |
+| Adherence Rate              | Percentage of patients consistently using the app as intended.      | Critical for evaluating effectiveness in supporting treatment plans.                                |
+| Task Completion Rate        | Percentage of users successfully completing specific tasks.         | Indicates usability and navigation effectiveness.                                                  |
+| Time on Task                | Average time spent on completing specific tasks.                   | Highlights usability issues; shorter times with high completion suggest efficiency.                 |
+| Churn Rate                  | Percentage of users who stop using the app over time.              | High rates indicate dissatisfaction, prompting further investigation.                               |
+| Referral Rate               | Percentage of new users referred by existing users.                 | High rates indicate user satisfaction and organic growth potential.                                 |
+| Conversion Rate             | Percentage of users taking a desired action (e.g., signing up).    | Helps optimize marketing and onboarding processes.                                                 |
+| Health Outcome Metrics      | Metrics related to patient health improvements (e.g., reduced visits). | Essential for demonstrating the app's impact on patient health and justifying investment.          |
+| Support Request Volume      | Number of support requests or issues reported by users.            | High volume may indicate usability problems to address proactively.                                 |
 
 ## Digital Patient Solutions Data in Clinical Trials
 Digital Patient Solutions encompass various technologies designed to enhance patient engagement and data collection in clinical trials. This includes:
